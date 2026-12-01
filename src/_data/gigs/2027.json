@@ -69,6 +69,19 @@
         }
       ],
       "program": {}
+    },
+    {
+      "date": "2027-04-29",
+      "series": "Lake City Contra Dance",
+      "series_url": "https://www.seattledance.org/contra/lakecity/",
+      "location": "Seattle, WA",
+      "bands": [
+        {
+          "name": "Williwaw",
+          "members": "Alex Sturbaum (bodhran), Marni Rachmiel (flute), Brian Lindsay (whistles), Ezra Jane Landsman (guitar)"
+        }
+      ],
+      "program": {}
     }
   ]
 }
