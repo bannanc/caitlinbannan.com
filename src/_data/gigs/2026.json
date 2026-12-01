@@ -474,7 +474,59 @@
           "members": "Anne Peterson, Brooke Tanner, Gabriel Pope, Matt Gimpelevitch, Nathan Brazil, and Claire Williams"
         }
       ],
-      "program": {}
+      "program": {
+        "break_after": 6,
+        "dances": [
+          {
+            "title": "Berkeley Bind",
+            "author": "Erik Hoffman"
+          },
+          {
+            "title": "Salmonella Evening",
+            "author": "Steve Zakon-Anderson"
+          },
+          {
+            "title": "Get Me Going",
+            "author": "Lisa Greenleaf"
+          },
+          {
+            "title": "Pizza Shop",
+            "author": "Yoyo Zhou"
+          },
+          {
+            "title": "Butter Her up 2012",
+            "author": "John Coffman"
+          },
+          {
+            "title": "Still More O'Moore",
+            "author": "Jim Kitch"
+          },
+          {
+            "title": "Leap of Faith",
+            "author": "Bob Isaacs"
+          },
+          {
+            "title": "Trust",
+            "author": "Chris Page"
+          },
+          {
+            "title": "Snake Oil Reel",
+            "author": "Rober Diggle"
+          },
+          {
+            "title": "Barack Me, Obamadeus",
+            "author": "Maia McCormick"
+          },
+          {
+            "title": "Airpants",
+            "author": "Lisa Greenleaf"
+          },
+          {
+            "title": "Maliza's Magical Mystery Motion",
+            "author": "Cary Ravitz"
+          }
+        ]
+      }
     }
   ]
 }
