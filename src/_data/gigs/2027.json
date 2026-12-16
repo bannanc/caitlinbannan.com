@@ -82,6 +82,20 @@
         }
       ],
       "program": {}
+    },
+    {
+      "date": "2027-05-08",
+      "series": "Bellingham Country Dance Society",
+      "series_url": "https://bellinghamcountrydance.org/location-contact-info/",
+      "location": "Bellingham, WA",
+      "bands": [
+        {
+          "name": "Open Band"
+        }
+      ],
+      "program": {
+        "notes": "At this event I'll be leading the open caller night. Please reach out to me or the Bellingham Country Dance Society if you're interested in participating as a caller. Please reach out to BCDS if you have questions about the open band. "
+      }
     }
   ]
 }
